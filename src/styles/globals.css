@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background-color: #0a0a0f; color: #ffffff; font-family: 'Inter', sans-serif; overflow-x: hidden; }
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: #0a0a0f; }
+  ::-webkit-scrollbar-thumb { background: #00d4ff; border-radius: 2px; }
+}
+
+@layer components {
+  .cyber-btn {
+    @apply px-6 py-3 font-orbitron font-bold text-sm uppercase tracking-widest
+           border border-cyber-blue text-cyber-blue
+           hover:bg-cyber-blue hover:text-cyber-black
+           transition-all duration-300 ease-in-out
+           shadow-[0_0_20px_#00d4ff33] hover:shadow-[0_0_40px_#00d4ff88];
+  }
+  .cyber-card {
+    @apply bg-cyber-dark border border-cyber-blue/20 rounded-lg p-6
+           hover:border-cyber-blue/60 hover:shadow-[0_0_30px_#00d4ff22]
+           transition-all duration-500 ease-in-out;
+  }
+  .glow-text {
+    @apply text-cyber-blue font-orbitron;
+    text-shadow: 0 0 20px #00d4ff, 0 0 40px #00d4ff55;
+  }
+  .section-title {
+    @apply font-orbitron font-black text-4xl md:text-5xl uppercase tracking-wider;
+  }
+}
