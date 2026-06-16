@@ -1,5 +1,9 @@
 name = "cyber-portfolio-3d"
 compatibility_date = "2024-01-01"
+routes = [
+  { pattern = "createwithalli.com", zone_id = "12f1c0f18b1677e1d6af546040ab3595" },
+  { pattern = "*.createwithalli.com", zone_id = "12f1c0f18b1677e1d6af546040ab3595" }
+]
 
 [site]
 bucket = "./dist"
